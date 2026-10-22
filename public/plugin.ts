@@ -21,8 +21,10 @@ import {
 } from './types';
 import { PLUGIN_NAME } from '../common';
 
-export class DashboardsJobSchedulerPlugin
-  implements Plugin<DashboardsJobSchedulerPluginSetup, DashboardsJobSchedulerPluginStart> {
+export class DashboardsJobSchedulerPlugin implements Plugin<
+  DashboardsJobSchedulerPluginSetup,
+  DashboardsJobSchedulerPluginStart
+> {
   public setup(core: CoreSetup): DashboardsJobSchedulerPluginSetup {
     // Register an application into the side navigation menu
     core.application.register({

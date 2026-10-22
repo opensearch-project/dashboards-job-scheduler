@@ -6,7 +6,7 @@
  * compatible open source license.
  */
 
-require('@testing-library/jest-dom/extend-expect');
+require('@testing-library/jest-dom');
 
 const { configure } = require('@testing-library/react');
 

@@ -17,8 +17,10 @@ import {
 import { DashboardsJobSchedulerPluginSetup, DashboardsJobSchedulerPluginStart } from './types';
 import { defineRoutes } from './routes';
 
-export class DashboardsJobSchedulerPlugin
-  implements Plugin<DashboardsJobSchedulerPluginSetup, DashboardsJobSchedulerPluginStart> {
+export class DashboardsJobSchedulerPlugin implements Plugin<
+  DashboardsJobSchedulerPluginSetup,
+  DashboardsJobSchedulerPluginStart
+> {
   private readonly logger: Logger;
 
   constructor(initializerContext: PluginInitializerContext) {
